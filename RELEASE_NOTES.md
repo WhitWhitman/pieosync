@@ -1,6 +1,8 @@
 # MindMake 4.0 public beta 1
 
-December 12, 2026 · [Recommended download](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-beta.1.zip) · [SHA-256](downloads/SHA256SUMS-4.0-beta.1.txt) · [X3.0 rollback](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-X3.0-beta.2.zip)
+December 12, 2026 · [Recommended download](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-beta.1.zip) · [Quick Start PDF](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-Guide.pdf) · [SHA-256](downloads/SHA256SUMS-4.0-beta.1.txt) · [X3.0 rollback](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-X3.0-beta.2.zip)
+
+The eight-page Quick Start guide is included in the ZIP and available separately. This package keeps the core program, the fictional Harbor project and the test suite. We removed optional review templates and design drafts. The checksums changed with the packaging. [Earlier checksums](https://github.com/WhitWhitman/pieosync/blob/199975369ea693732b626db46416226eff66d439/downloads/SHA256SUMS-4.0-beta.1.txt) apply to the earlier download without the guide.
 
 ## What's new
 
@@ -12,7 +14,7 @@ December 12, 2026 · [Recommended download](https://github.com/WhitWhitman/pieos
 
 All 224 automated tests passed on the extracted ZIP. We also compared one real blocked task and three selected notes with their 3.0 originals. In a separate fresh session, the assistant recovered the task, next step, approval requirement and a test question with its reason. No scheduling action occurred. Private work and test records are excluded.
 
-This is a limited migration trial. Keep your working 3.0 folder and backup. There is no background recorder, automatic whole-workspace import or two-way sync. The short decision guide is included. The full Gauntlet Pro protocol requires a separately supplied copy.
+This is a limited migration trial. Keep your working 3.0 folder and backup. There is no background recorder, automatic whole-workspace import or two-way sync. The optional Gauntlet Pro materials are excluded.
 
 ## Earlier 3.0 releases
 

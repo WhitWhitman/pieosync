@@ -2,7 +2,7 @@
 
 **A second brain your AI operates, with you in control.**
 
-[**Download MindMake 4.0 public beta 1 (recommended)**](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-beta.1.zip) · [Keep or restore X3.0 beta.2](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-X3.0-beta.2.zip) · [Release notes](RELEASE_NOTES.md)
+[**Download MindMake 4.0 public beta 1 (recommended)**](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-beta.1.zip) · [Quick Start PDF](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-Guide.pdf) · [Keep or restore X3.0 beta.2](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-X3.0-beta.2.zip) · [Release notes](RELEASE_NOTES.md)
 
 I have ADHD and dyslexia. I built MindMake so I could come back after a distraction without rebuilding the whole picture.
 
@@ -10,7 +10,7 @@ MindMake helps your AI keep track of your projects, decisions and next steps in 
 
 ## Start with 4.0
 
-1. Unzip **MindMake-4.0** in a separate folder. Open **START_HERE.md**. Try the fictional rehearsal in a browser or use a local assistant with file access and Python 3.10 or later.
+1. Unzip **MindMake-4.0** in a separate folder. Open **START_HERE.md** or the enclosed **MindMake-4.0-Guide.pdf**. Try the fictional rehearsal in a browser or use a local assistant with file access and Python 3.10 or later.
 2. Give the assistant a private working folder and the starter message in **START_HERE.md**. Try one project at a time. Store the project copy and its history side by side, with a separate backup.
 3. Start a new chat with access to the same files. Ask **“Where was I, what idea did we leave open, and what needs my decision?”**
 
