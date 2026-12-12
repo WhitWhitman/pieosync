@@ -1,4 +1,22 @@
-# MINDMAKE X3.0 — beta.2 intake correction
+# MindMake 4.0 public beta 1
+
+December 12, 2026 · [Recommended download](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-beta.1.zip) · [SHA-256](downloads/SHA256SUMS-4.0-beta.1.txt) · [X3.0 rollback](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-X3.0-beta.2.zip)
+
+## What's new
+
+- Catch a significant idea during a session. Keep its reason and follow-up questions together. The latest entry appears on the start page and the full record follows the handoff.
+- Check a separate project history for missing or altered records. Retrying an identical latest capture avoids a duplicate.
+- Bring over a selected 3.0 task and named notes for review. A blocked task can be copied for reference and stays blocked even after the source comparison passes.
+
+## What we verified
+
+All 224 automated tests passed on the extracted ZIP. We also compared one real blocked task and three selected notes with their 3.0 originals. In a separate fresh session, the assistant recovered the task, next step, approval requirement and a test question with its reason. No scheduling action occurred. Private work and test records are excluded.
+
+This is a limited migration trial. Keep your working 3.0 folder and backup. There is no background recorder, automatic whole-workspace import or two-way sync. The short decision guide is included. The full Gauntlet Pro protocol requires a separately supplied copy.
+
+## Earlier 3.0 releases
+
+### MINDMAKE X3.0 — beta.2 intake correction
 
 [Download the corrected workspace](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-X3.0-beta.2.zip).
 
