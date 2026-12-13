@@ -1,6 +1,16 @@
+# MindMake 4.0 public beta 2
+
+December 13, 2026 · [Recommended download](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-beta.2.zip) · [SHA-256](downloads/SHA256SUMS-4.0-beta.2.txt) · [Previous beta](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-beta.1.zip)
+
+**Use a PPI.** Put a versioned Portable Plug-in™ in **PPI Inbox**. When your assistant loads MindMake with local write access and follows AGENTS.md, Skill Maker automatically creates a job folder and a local skill. Load one helper at a time. PDFs need pdftotext or pypdf. Markdown works with Python alone. On Mac, leave **Skill Maker.command** open for continuous intake. PPIs are supplied separately.
+
+Open the new package separately. Keep your originals and histories. The Quick Start PDF covers the previous beta workflow. See START_HERE.md and Brain/SKILL_MAKER.md for intake, checks, version handling and the optional watcher. Nothing starts at login. Registration does not certify a product or install a global plugin. The existing GUARD protections remain in force.
+
+All 237 automated tests passed on a fresh extraction. A separate Mac watcher trial registered four supplied PDFs and a second scan created no duplicates. These checks cover MindMake. Each PPI needs its own behavior tests.
+
 # MindMake 4.0 public beta 1
 
-December 12, 2026 · [Recommended download](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-beta.1.zip) · [Quick Start PDF](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-Guide.pdf) · [SHA-256](downloads/SHA256SUMS-4.0-beta.1.txt) · [X3.0 rollback](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-X3.0-beta.2.zip)
+December 12, 2026 · [Previous download](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-beta.1.zip) · [Quick Start PDF](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-Guide.pdf) · [SHA-256](downloads/SHA256SUMS-4.0-beta.1.txt) · [X3.0 rollback](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-X3.0-beta.2.zip)
 
 The eight-page Quick Start guide is included in the ZIP and available separately. This package keeps the core program, the fictional Harbor project and the test suite. We removed optional review templates and design drafts. The checksums changed with the packaging. [Earlier checksums](https://github.com/WhitWhitman/pieosync/blob/199975369ea693732b626db46416226eff66d439/downloads/SHA256SUMS-4.0-beta.1.txt) apply to the earlier download without the guide.
 

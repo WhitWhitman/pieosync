@@ -2,9 +2,9 @@
 
 **A second brain your AI operates, with you in control.**
 
-[**Download MindMake 4.0 public beta 1 (recommended)**](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-beta.1.zip) · [Quick Start PDF](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-Guide.pdf) · [Keep or restore X3.0 beta.2](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-X3.0-beta.2.zip) · [Release notes](RELEASE_NOTES.md)
+[**Download MindMake 4.0 public beta 2 (recommended)**](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-beta.2.zip) · [Quick Start PDF](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-Guide.pdf) · [Keep or restore X3.0 beta.2](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-X3.0-beta.2.zip) · [Release notes](RELEASE_NOTES.md)
 
-I have ADHD and dyslexia. I built MindMake so I could come back after a distraction without rebuilding the whole picture.
+I built MindMake so I could come back after a distraction without rebuilding the whole picture.
 
 MindMake helps your AI keep track of your projects, decisions and next steps in files you own. You can ask where you left off, which idea you wanted to revisit and what still needs your approval.
 
@@ -16,9 +16,11 @@ MindMake helps your AI keep track of your projects, decisions and next steps in 
 
 An assistant can save a significant “what if” and its reason while you work. A fresh chat can check for missing records and pick up an open question. A saved suggestion grants no permission to act. The assistant can miss an idea. Nothing records conversations in the background.
 
+**Use a PPI.** Put a versioned Portable Plug-in™ in **PPI Inbox**. When your assistant loads MindMake with local write access and follows AGENTS.md, Skill Maker automatically creates a job folder and a local skill. Load one helper at a time. PDFs need pdftotext or pypdf. Markdown works with Python alone. On Mac, leave **Skill Maker.command** open for continuous intake. PPIs are supplied separately.
+
 **Already using 3.0?** Keep your working folder intact. Follow **Brain/RC2.md** inside the beta for a supervised trial with one task and selected notes. Existing permissions, accounts, reminders and live tasks stay in 3.0. To roll back, keep any new 4.0 notes, reopen your original 3.0 folder and reconcile changes manually. The ZIP alone cannot restore personal data.
 
-[Verify the 4.0 ZIP](downloads/SHA256SUMS-4.0-beta.1.txt) · [Read the test results](RELEASE_NOTES.md)
+[Verify the 4.0 ZIP](downloads/SHA256SUMS-4.0-beta.2.txt) · [Read the test results](RELEASE_NOTES.md)
 
 ## X3.0 rollback and setup
 
