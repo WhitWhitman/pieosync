@@ -1,2 +1,2 @@
-9e60d6a5e3be9f7f61b98fcc50532ded1a3c1deb5819f518d01817755d63607e  MindMake-4.0-beta.1.zip
+5f10d438c1240c701bf3a8b2c3e21662ad5ddbf2203b0c081f2cb0cad21b36a2  MindMake-4.0-beta.1.zip
 8ca2d4633092a9a589baad2984ffe3ebf2bfd5acfda613a84f99a80e95368972  MindMake-4.0-Guide.pdf

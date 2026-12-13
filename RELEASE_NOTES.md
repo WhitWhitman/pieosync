@@ -4,6 +4,10 @@ December 12, 2026 · [Recommended download](https://github.com/WhitWhitman/pieos
 
 The eight-page Quick Start guide is included in the ZIP and available separately. This package keeps the core program, the fictional Harbor project and the test suite. We removed optional review templates and design drafts. The checksums changed with the packaging. [Earlier checksums](https://github.com/WhitWhitman/pieosync/blob/199975369ea693732b626db46416226eff66d439/downloads/SHA256SUMS-4.0-beta.1.txt) apply to the earlier download without the guide.
 
+**December 13, 2026 update**
+
+The recommended ZIP now identifies GUARD as MindMake X4.0 public beta 1. It explains how to check a prepared job’s history and makes clear that overrides are unavailable in this beta. All ten safeguards remain in place. Only GUARD.md and the checksum list changed inside the ZIP. All 224 tests passed on the corrected package. [Checksums for the previous ZIP with the guide](https://github.com/WhitWhitman/pieosync/blob/fc0f7a645ea396f8ce0d038e8a66793bcbff7a1d/downloads/SHA256SUMS-4.0-beta.1.txt) remain available.
+
 ## What's new
 
 - Catch a significant idea during a session. Keep its reason and follow-up questions together. The latest entry appears on the start page and the full record follows the handoff.

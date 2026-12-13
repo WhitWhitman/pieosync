@@ -1,5 +1,5 @@
 0e2b1a7b16b594bf16e8304aaa4d099e0a9a1d50aa2b02490ae67d7dde0498db  MindMake-X3.0-beta.1.zip
 764ba34be1d5278d8f61619392b5723ee6d33b9c7a48415c3b0c31cad20ceac8  MindMake-X3.0-Guide.pdf
 4ea0a12d9883b0b951e209ec67f90c15cbad8e620527afb1539d3ff415adbd2c  MindMake-X3.0-beta.2.zip
-9e60d6a5e3be9f7f61b98fcc50532ded1a3c1deb5819f518d01817755d63607e  MindMake-4.0-beta.1.zip
+5f10d438c1240c701bf3a8b2c3e21662ad5ddbf2203b0c081f2cb0cad21b36a2  MindMake-4.0-beta.1.zip
 8ca2d4633092a9a589baad2984ffe3ebf2bfd5acfda613a84f99a80e95368972  MindMake-4.0-Guide.pdf
