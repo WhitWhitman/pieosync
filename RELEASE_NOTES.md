@@ -8,6 +8,8 @@ Open the new package separately. Keep your originals and histories. The Quick St
 
 All 237 automated tests passed on a fresh extraction. A separate Mac watcher trial registered four supplied PDFs and a second scan created no duplicates. These checks cover MindMake. Each PPI needs its own behavior tests.
 
+**December 14, 2026 update:** The assistant now checks the installed PPI registry for relevant work even when no PPI is named and the task is offline. Skill Maker additions appear on the next lookup. No private PPI catalog or helpers are bundled and no helper text loads at startup merely because it is installed. Repacked only the three instruction files and their internal checksum list. All 237 automated tests passed; a fresh extraction also found a newly installed sample in its local registry. [Previous beta 2 checksums](https://github.com/WhitWhitman/pieosync/blob/a1e952fa7534174ea89024ade29bed12b99c7efc/downloads/SHA256SUMS-4.0-beta.2.txt).
+
 # MindMake 4.0 public beta 1
 
 December 12, 2026 · [Previous download](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-beta.1.zip) · [Quick Start PDF](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-4.0-Guide.pdf) · [SHA-256](downloads/SHA256SUMS-4.0-beta.1.txt) · [X3.0 rollback](https://github.com/WhitWhitman/pieosync/raw/refs/heads/main/downloads/MindMake-X3.0-beta.2.zip)

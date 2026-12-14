@@ -18,6 +18,8 @@ An assistant can save a significant “what if” and its reason while you work.
 
 **Use a PPI.** Put a versioned Portable Plug-in™ in **PPI Inbox**. When your assistant loads MindMake with local write access and follows AGENTS.md, Skill Maker automatically creates a job folder and a local skill. Load one helper at a time. PDFs need pdftotext or pypdf. Markdown works with Python alone. On Mac, leave **Skill Maker.command** open for continuous intake. PPIs are supplied separately.
 
+**Find installed PPIs automatically.** For work that could use a helper, the assistant checks this workspace’s local PPI list first, even offline. Newly registered PPIs appear on the next lookup. It opens only the relevant helper, not all PPIs at startup. There is no bundled private catalog.
+
 **Already using 3.0?** Keep your working folder intact. Follow **Brain/RC2.md** inside the beta for a supervised trial with one task and selected notes. Existing permissions, accounts, reminders and live tasks stay in 3.0. To roll back, keep any new 4.0 notes, reopen your original 3.0 folder and reconcile changes manually. The ZIP alone cannot restore personal data.
 
 [Verify the 4.0 ZIP](downloads/SHA256SUMS-4.0-beta.2.txt) · [Read the test results](RELEASE_NOTES.md)
